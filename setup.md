@@ -27,7 +27,7 @@ Optional:
 cd ~
 mkdir ftpi
 cd ftpi
-git clone https://github.com/AlracWebmaven/playground.git
+git clone https://github.com/eXpire163/ftPi.git
 `
 
 ## 3. Install NodeJS
