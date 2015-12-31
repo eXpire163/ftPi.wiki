@@ -24,11 +24,14 @@ Optional:
 ## 2. Download ftpi Code
 
 `sudo apt-get install git
+
 cd ~
+
 mkdir ftpi
+
 cd ftpi
-git clone https://github.com/eXpire163/ftPi.git
-`
+
+git clone https://github.com/eXpire163/ftPi.git`
 
 ## 3. Install NodeJS
 
