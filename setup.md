@@ -22,6 +22,10 @@ Optional:
 
 `sudo apt-get upgrade`
 
+### 1.2 Install i2c / MotorShield
+
+follow [this guide](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/overview)
+
 ## 2. Download ftpi Code
 
 `sudo apt-get install git
