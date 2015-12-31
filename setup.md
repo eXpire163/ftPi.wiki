@@ -4,6 +4,7 @@
 2. Adafruit DC and Stepper Motor HAT for Raspberry Pi
 
 Optional:
+- Wifi Module
 - Webcam
 - USB Powerbank
 - USB Cables
@@ -53,4 +54,38 @@ Add at the end:
 
 `/usr/local/bin/forever start /home/pi/ftpi/noderoot/server.js` 
 
+## 5. setup python and autobahn
+//TODO install python / python dev / easy_install / autobahn
+Follow this guide -> i skipped the pypy setup and just ran it on python native [setup](http://tavendo.com/blog/post/pypy-on-the-pi/)
 
+### 5.1 Autostart python server
+
+`sudo nano /etc/rc.local`
+
+Add at the end:
+
+`sudo python /home/pi/ftpi/pythonserver/server.py` 
+
+## 6. (optional for Webcam)
+
+follow [this guide](https://wolfpaulus.com/journal/embedded/raspberrypi_webcam/)
+[[stream]] - clone of the site if link is down
+
+### Autostart Webcam
+
+
+`sudo nano /etc/rc.local`
+
+Add at the end:
+
+`//TODO CHeck for command` 
+
+TIP: run `top` to see your CPU usage, if over 90%, lower -q (qualtity to linke 50) or resolution. This depends on your raspberry 
+
+## XX. Tests
+
+Just open in browser
+
+- Website -> http://[yourPiIP]:8081/
+- Webcam -> http://[youtPiIP]:8883/
+- PythonServer -> http://[yourPiIP]:9000/
